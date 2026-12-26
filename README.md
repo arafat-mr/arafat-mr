@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.ibb.co/b5cjnX6q/Listen-i-will-give-prompt-u-have-to-generat-image-1.png" alt="Yeasin Arafat, frontend developer" width="100%" />
+  <img src="./banner.svg" alt="Yeasin Arafat, frontend developer" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I’m Yeasin Arafat</h1>
